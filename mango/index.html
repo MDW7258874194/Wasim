@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Mango Store</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff8e1; }
+    header { background: #ff9800; color: white; padding: 15px; text-align: center; }
+    nav { background: #f57c00; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .hero { padding: 40px; text-align: center; }
+    .hero h1 { font-size: 36px; color: #e65100; }
+    .products { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; padding: 20px; }
+    .card { background: white; padding: 15px; border-radius: 10px; width: 250px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; }
+    .card img { width: 100%; border-radius: 10px; height: 200px; object-fit: cover; }
+    .btn { background: #25D366; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; margin-top: 10px; }
+    footer { background: #ff9800; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Fresh Mango Store</h2>
+  <p>Direct Farm se Aapke Ghar Tak</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Best Quality Mangoes Available 🥭</h1>
+  <p>Order Now and Enjoy Fresh & Sweet Mangoes</p>
+</section>
+
+<section id="products" class="products">
+  <div class="card">
+    <img src="WhatsApp Image 2026-04-13 at 11.28.30 (1).jpeg" alt="Imam Prasad Mango">
+    <h3>Imam Prasad</h3>
+    <p>Premium Quality Mango</p>
+    <button class="btn" onclick="orderNow()">Order on WhatsApp</button>
+  </div>
+
+  <div class="card">
+    <img src="WhatsApp Image 2026-04-13 at 11.28.32.jpeg" alt="Badami Mango">
+    <h3>Badami</h3>
+    <p>Sweet & Juicy Mango</p>
+    <button class="btn" onclick="orderNow()">Order on WhatsApp</button>
+  </div>
+
+  <div class="card">
+    <img src="WhatsApp Image 2026-04-13 at 11.28.33.jpeg" alt="Raspuri Mango">
+    <h3>Raspuri</h3>
+    <p>Perfect for Juice & Taste</p>
+    <button class="btn" onclick="orderNow()">Order on WhatsApp</button>
+  </div>
+
+  <div class="card">
+    <img src="WhatsApp Image 2026-04-14 at 19.27.37.jpeg" alt="Raw Mango">
+    <h3>Farm Fresh Raw Mango</h3>
+    <p>Direct from Tree</p>
+    <button class="btn" onclick="orderNow()">Order on WhatsApp</button>
+  </div>
+</section>
+
+<section id="contact" class="hero">
+  <h2>Contact Us</h2>
+  <p>Phone / WhatsApp: 8860081579</p>
+</section>
+
+<footer>
+  <p>© 2026 Fresh Mango Store</p>
+</footer>
+
+<script>
+  function orderNow() {
+    window.open("https://wa.me/918860081579", "_blank");
+  }
+</script>
+
+</body>
+</html>
